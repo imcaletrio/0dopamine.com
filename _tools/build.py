@@ -57,8 +57,8 @@ TT = "https://www.tiktok.com/@0dopamine_app"
 BRAND_ALT = ["0D", "Zero Dopamine", "0 Dopamine"]
 
 # --- iPhone ---------------------------------------------------------------
-IOS_LIVE = False            # True cuando la app esté publicada en la App Store
-IOS_RELEASED = None         # fecha de publicación en la App Store, "AAAA-MM-DD"
+IOS_LIVE = True             # True cuando la app esté publicada en la App Store
+IOS_RELEASED = "2026-11-22"       # fecha de publicación en la App Store, "AAAA-MM-DD"
 APP_STORE_ID = "6787190463"  # App Store Connect › App Information › Apple ID
 APP_STORE = f"https://apps.apple.com/app/id{APP_STORE_ID}"
 IOS_MIN = "16.0"
@@ -106,12 +106,12 @@ PAGES = [
         "robots": "index, follow, max-image-preview:large, max-snippet:-1",
         "ios": {
             "title": {
-                "es": "0Dopamine: frena Shorts, Reels y TikTok en Android y iPhone | Gratis",
-                "en": "0Dopamine: Curb Shorts, Reels & TikTok on Android and iPhone",
+                "es": "0Dopamine: bloquea Shorts, Reels y TikTok | Android y iPhone",
+                "en": "0Dopamine: Block Shorts, Reels & TikTok | Android & iPhone",
             },
             "desc": {
-                "es": "App gratis para Android y iPhone que frena TikTok, Instagram, YouTube o cualquier app con una pausa o una respiración 4-7-8 antes de abrirla. Horarios, límites diarios y bloqueo total. Sin vender tus datos.",
-                "en": "Free app for Android and iPhone that slows down TikTok, Instagram, YouTube or any app with a pause or a 4-7-8 breath before it opens. Schedules, daily limits and full blocks. We never sell your data.",
+                "es": "App gratis para Android y iPhone que bloquea o frena TikTok, Instagram, YouTube o cualquier app con una pausa o una respiración 4-7-8 antes de abrirla. Horarios, límites diarios y bloqueo total. Sin vender tus datos.",
+                "en": "Free app for Android and iPhone that blocks or slows down TikTok, Instagram, YouTube or any app with a pause or a 4-7-8 breath before it opens. Schedules, daily limits and full blocks. We never sell your data.",
             },
         },
     },
